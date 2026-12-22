@@ -1,4 +1,12 @@
-# archivista-as
+# archivista-ng
+
+> **Progetto archiviato, non più sviluppato.**
+> La ricerca avanzata offerta da archivista-ng (interfaccia Vue) e archimista-api (API Python)
+> è integrata nella pagina di ricerca di [archivista](https://github.com/francesco74/archivista)
+> dalla versione 4.0 (branch `4.0`), insieme ad [archimista](https://github.com/francesco74/archimista) 4.0.
+> Il repository resta consultabile in sola lettura.
+
+Interfaccia di ricerca avanzata per archivista (Vue 3 + Vite).
 
 This template should help get you started developing with Vue 3 in Vite.
 
